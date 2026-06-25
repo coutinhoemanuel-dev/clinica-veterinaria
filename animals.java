@@ -11,5 +11,6 @@ public class animals {
     public void exibirinformacoes(){
         System.out.println("nome: "+Nome);
         System.out.println("idade: "+Idade);
+        System.out.println("especie: "+Especie);
     }
 }
